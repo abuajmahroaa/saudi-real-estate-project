@@ -1,0 +1,4 @@
+model,MAE (log),RMSE (log),R²,MAE (SAR/m²),Median APE %
+Baseline (median),1.262,1.541,-0.029,1506.242,75.648
+Linear regression,0.687,0.934,0.622,968.918,45.899
+Random forest,0.654,0.896,0.652,906.693,42.796

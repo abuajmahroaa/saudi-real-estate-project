@@ -1,0 +1,16 @@
+,coefficient,% effect on price per m²
+log_area,-0.738,
+year,0.122,13.0
+region_en_Al-Baha,-1.612,-80.1
+region_en_Al-Jouf,-1.54,-78.6
+region_en_Asir,-1.032,-64.4
+region_en_Eastern Province,-0.267,-23.5
+region_en_Hail,-1.58,-79.4
+region_en_Jazan,-0.904,-59.5
+region_en_Madinah,-0.289,-25.1
+region_en_Makkah,0.029,2.9
+region_en_Najran,-1.883,-84.8
+region_en_Northern Borders,-1.974,-86.1
+region_en_Qassim,-1.12,-67.4
+region_en_Tabuk,-0.721,-51.4
+class_en_Commercial,0.454,57.4

@@ -1,0 +1,6 @@
+,test,statistic,p,effect,decision (α = 0.05)
+H1,Kruskal–Wallis (regions),247467.256,< 0.001,ε² = 0.190,Reject H₀
+H2,Spearman (area vs price/m²),-0.415,< 0.001,ρ = -0.415,Reject H₀
+H3,Kruskal–Wallis (years),64308.019,< 0.001,ε² = 0.049; median 2020→2025: +179.5 %,Reject H₀
+H4,"Mann–Whitney U, one-sided",86176408866.0,< 0.001,r = 0.015; medians 770 vs 686 SAR/m²,Reject H₀
+H5,χ² independence (region × class),14079.789,< 0.001,Cramér's V = 0.104,Reject H₀

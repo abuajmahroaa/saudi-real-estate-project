@@ -1,0 +1,4 @@
+model,CV MAE,CV RMSE,CV R²,CV R² sd
+Baseline (median),1.233,1.54,-0.01,0.003
+Linear regression,0.762,1.005,0.57,0.004
+Random forest,0.688,0.929,0.632,0.005

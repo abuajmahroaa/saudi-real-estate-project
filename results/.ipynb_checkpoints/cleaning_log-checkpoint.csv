@@ -1,0 +1,6 @@
+step,rows
+raw rows,1444719
+after removing duplicate records,1392273
+after dropping missing price/area/year/region,1392260
+invalid rows removed,10314
+"final: Residential + Commercial, 2020–2025",1305789
